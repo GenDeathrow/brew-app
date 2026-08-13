@@ -105,7 +105,7 @@ window.addEventListener(
     handleNavigation
 );
 
-initialize();
+await initialize();
 
 handleNavigation();
 
