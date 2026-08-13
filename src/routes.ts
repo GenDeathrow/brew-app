@@ -86,10 +86,7 @@ export function registerRoutes(router: Router): void {
 
     router.get( "/recipes/create", RecipeController.create );
 
-    // router.get(
-    //     "/recipes/:id",
-    //     RecipeController.show
-    // );
+    router.get( "/recipes/:id", RecipeController.show );
 
     // router.get(
     //     "/recipes/:id/edit",
